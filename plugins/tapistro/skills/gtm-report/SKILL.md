@@ -19,6 +19,6 @@ Format, one screen:
 - **Table:** metric · this period · previous · change.
 - **Journeys:** top journeys by activations, and any with failed runs or a sharp drop.
 - **Spend:** total credits and the top 3 journeys by cost.
-- **Needs attention:** at most 3 items, each with its fix or the skill to run (journey-health, in-market-accounts).
+- **Needs attention:** at most 3 items, each with its fix or the skill to run (journey-health).
 
 Report numbers as the tools return them; do not estimate missing ones. Say which metrics were unavailable.

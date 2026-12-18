@@ -10,7 +10,6 @@ Connects Claude to [Tapistro](https://tapistro.com), a B2B go-to-market platform
   - `/tapistro:ai-agent-builder` — design an AI Agent and test it on real records before saving.
   - `/tapistro:build-journey` — source → AI Agents → persona → destination, previewing each piece.
   - `/tapistro:journey-health` — drop-offs, failed runs and activation errors, with the fix and a re-run from the fixed step.
-  - `/tapistro:in-market-accounts` — accounts ranked by intent and fit, flagging those not yet activated.
   - `/tapistro:account-brief` — one-page brief on an account.
   - `/tapistro:write-outreach` — a first-touch email or LinkedIn note grounded in Tapistro data.
   - `/tapistro:gtm-report` — period digest of pipeline, activations and credit usage.
